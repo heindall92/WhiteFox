@@ -19,7 +19,8 @@ async function axe(page, label) {
 
 (async () => {
   const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
-  for (const vp of [{ w: 1440, h: 900, n: 'desk' }, { w: 390, h: 844, n: 'movil' }]) {
+  // VISTA=desk o VISTA=movil corre solo una de las dos, para lanzarlas en paralelo
+  for (const vp of [{ w: 1440, h: 900, n: 'desk' }, { w: 390, h: 844, n: 'movil' }].filter(v => !process.env.VISTA || process.env.VISTA === v.n)) {
     console.log(`\n== Viewport ${vp.w}px ==`);
     const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, deviceScaleFactor: 2, colorScheme: 'light', locale: 'es-ES' });
     const page = await ctx.newPage();
@@ -69,6 +70,8 @@ async function axe(page, label) {
       ok(!(await page.isVisible('#coach')), 'en móvil «Siguiente paso» no tapa la portada');
       await page.mouse.move(200, 600);
       for (let k = 0; k < 6; k++) { await page.mouse.wheel(0, 500); await page.waitForTimeout(150); }
+      // mientras hay un aviso en pantalla el recuadro se aparta: los dos van en el mismo sitio
+      await page.waitForFunction(() => !document.querySelector('.toast'), null, { timeout: 8000 });
       await page.waitForTimeout(300);
       ok(await page.isVisible('#coach'), 'en móvil «Siguiente paso» aparece al bajar');
     }
@@ -660,7 +663,9 @@ async function axe(page, label) {
       const [dl] = await Promise.all([q.waitForEvent('download'), q.click('main button:has-text("Descargar progreso")')]);
       const bk = path.join(SHOTS, 'copia.json'); await dl.saveAs(bk);
       await q.evaluate(() => { S.quiz = {}; S.prog = {}; save(); render(); });
-      await q.setInputFiles('main input[type=file]', bk); await q.waitForTimeout(500);
+      await q.setInputFiles('main input[type=file]', bk); await q.waitForSelector('#modal .cmp-t');
+      ok(!(await q.evaluate(() => S.quiz.e0)), 'antes de restaurar se enseña qué cambia, sin tocar nada');
+      await q.click('#modal button:has-text("Restaurar la copia")'); await q.waitForTimeout(500);
       ok(await q.evaluate(() => !!S.quiz.e0 && !!S.quiz.e1), 'restaurar la copia recupera el progreso');
       fs.writeFileSync(path.join(SHOTS, 'mala.json'), '{"x":1}');
       await q.setInputFiles('main input[type=file]', path.join(SHOTS, 'mala.json')); await q.waitForTimeout(300);

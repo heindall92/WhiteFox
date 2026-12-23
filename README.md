@@ -10,7 +10,7 @@
 
 <p align="center">
   <img alt="Licencia: todos los derechos reservados" src="https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-1A4F8A?style=flat"/>
-  <img alt="Versión 2.6.2" src="https://img.shields.io/badge/versi%C3%B3n-2.6.2-4A97E8?style=flat"/>
+  <img alt="Versión 2.7.0" src="https://img.shields.io/badge/versi%C3%B3n-2.7.0-4A97E8?style=flat"/>
   <img alt="Idiomas ES y EN" src="https://img.shields.io/badge/idiomas-ES%20%C2%B7%20EN-7C4DFF?style=flat"/>
   <img alt="32 ejercicios" src="https://img.shields.io/badge/ejercicios-32-7C4DFF?style=flat"/>
   <img alt="Manual de 12 capítulos" src="https://img.shields.io/badge/manual-12%20cap%C3%ADtulos-4A97E8?style=flat"/>
@@ -34,7 +34,9 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
 - **32 ejercicios en 7 módulos** que empiezan por «¿qué es un escáner?», se comprueban solos mientras trabajas y terminan con un caso de una semana completa;
 - un **manual de 12 capítulos** con la imagen numerada de cada pantalla y **6 recorridos guiados** que te señalan el botón real y avanzan cuando lo pulsas;
 - una **bienvenida**, un recuadro de **siguiente paso** y botones de ayuda en cada término, para quien no lo ha abierto nunca;
-- **12 preguntas de entrevista** de Risk Manager con su respuesta modelo.
+- **12 preguntas de entrevista** de Risk Manager con su respuesta modelo;
+- **tus propios resultados**: importa un `.nessus` y practícalos con los mismos filtros, VPR, remediaciones e informes;
+- **Mi plan**, que reparte los ejercicios por los días que tú puedes y te los lleva a Google Calendar, Outlook o Apple Calendar.
 
 <div align="center">
 
@@ -60,7 +62,7 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
         <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
         <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
         <img alt="Lucide" src="https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white"/><br>
-        <sub><code>sin framework ni build · un único HTML de unos 230 KB · Web Crypto para Nessus DB · se abre con doble clic</code></sub>
+        <sub><code>sin framework ni build · un único HTML de 1,45 MB, con sus imágenes dentro · Web Crypto para Nessus DB · se abre con doble clic</code></sub>
       </td>
     </tr>
     <tr>
@@ -73,12 +75,12 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
         <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
         <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
         <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/><br>
-        <sub><code>el e2e completo en cada push y en cada PR · capturas como artefacto si algo falla</code></sub>
+        <sub><code>tres suites en paralelo en cada push y en cada PR · capturas como artefacto si algo falla</code></sub>
       </td>
     </tr>
     <tr>
       <td valign="top"><code>├─ ◈ pruebas:</code><br><br>
-        <img alt="E2E" src="https://img.shields.io/badge/e2e-92-2E8B57?style=for-the-badge"/>
+        <img alt="E2E" src="https://img.shields.io/badge/comprobaciones-415-2E8B57?style=for-the-badge"/>
         <img alt="axe" src="https://img.shields.io/badge/axe-0%20infracciones-2E8B57?style=for-the-badge"/><br>
         <sub><code>los 32 ejercicios, los 6 recorridos y los 12 capítulos usando la app · red y consola vigiladas · claro y oscuro, 1440 y 390 px</code></sub>
       </td>
@@ -92,7 +94,7 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2"><code>version: 2.1.0&nbsp;&nbsp;·&nbsp;&nbsp;licencia simulada: Essentials Plus (20 IPs) o Essentials (5 IPs)&nbsp;&nbsp;·&nbsp;&nbsp;red: 192.168.56.0/24 (ficticia)</code></td>
+      <td colspan="2"><code>version: 2.7.0&nbsp;&nbsp;·&nbsp;&nbsp;licencia simulada: Essentials Plus (20 IPs) o Essentials (5 IPs)&nbsp;&nbsp;·&nbsp;&nbsp;red: 192.168.56.0/24 (ficticia)</code></td>
     </tr>
   </tfoot>
 </table>
@@ -102,6 +104,19 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
 ---
 
 ## <img src="docs/assets/icons/sparkles.svg" width="20" height="20" valign="middle"/> Novedades
+
+### 2.7.0 · diciembre de 2026 · Tus resultados, tu plan y datos que cuadran
+
+- **Importar `.nessus`** (v2) y el `.db` cifrado de WhiteFox, soltando el archivo en la lista de escaneos.
+- **Mi plan**, **buscador** (Ctrl K o ⌘ K), **avisos** y **programación que lanza de verdad** con la aplicación abierta.
+- **KEV y EPSS contrastados** con CISA y FIRST el 22 de diciembre de 2026. Dos fallos llevaban la marca equivocada.
+- **Corregido un fallo de seguridad:** una copia de seguridad manipulada podía ejecutar código al restaurarla.
+- Teclado completo, deshacer en todos los borrados, siete colores de acento y móvil rehecho.
+
+<table><tr>
+<td width="50%"><img src="docs/capturas/v27-plan.png" alt="Mi plan: calendario del mes con los ejercicios repartidos y las tareas del día"/><br><sub>Mi plan.</sub></td>
+<td width="50%"><img src="docs/capturas/v27-importado.png" alt="Vulnerabilidades de un escaneo importado de un archivo .nessus"/><br><sub>Un <code>.nessus</code> importado.</sub></td>
+</tr></table>
 
 ### 2.6.2 · noviembre de 2026 · Primero tus datos, después la bienvenida
 
@@ -409,7 +424,11 @@ Host Discovery y Ping-Only Discovery no consumen licencia.
 
 **Informes y exportación.** Executive Summary, Detailed by Host y Detailed by Plugin en HTML, PDF y CSV; exportación `.nessus`, CSV y Nessus DB cifrado.
 
-**Lo que es solo del laboratorio** (no existe en Nessus): la nota del instructor en cada plugin, «Simular parche», los ejercicios y la ayuda.
+**Importación.** `.nessus` (v2) de hasta 40 MB y el `.db` cifrado de WhiteFox. El archivo se lee en tu navegador y no sale de él. Lo importado es de solo lectura: no gasta licencia ni cuenta para los ejercicios. El navegador da unos 5 MB de espacio; si no cabe, se recortan las salidas largas (y se avisa) o se rechaza sin tocar lo que ya tenías.
+
+**Programación.** Once, Daily, Weekly, Monthly y Yearly. Se lanza sola mientras WhiteFox está abierto; si estaba cerrado, recupera la última ejecución perdida al abrirlo.
+
+**Lo que es solo del laboratorio** (no existe en Nessus): la nota del instructor en cada plugin, «Simular parche», los ejercicios, Mi plan, el buscador y la ayuda.
 
 ## <img src="docs/assets/icons/server.svg" width="20" height="20" valign="middle"/> La red del laboratorio
 
@@ -425,7 +444,7 @@ Host Discovery y Ping-Only Discovery no consumen licencia.
 | .70 | ws-rrhh-01, Windows 10 | Parches y Chrome (solo con credenciales); AnyDesk no aprobado; malware |
 | .80 | NAS Samba | Samba vfs_fruit, FTP anónimo |
 
-Los plugins con ID 900000 o superior son inventados para el laboratorio. El resto de IDs y todos los CVE son reales; los textos y las puntuaciones son representativos.
+Los plugins con ID 900000 o superior son inventados para el laboratorio. El resto de IDs y todos los CVE son reales; los textos y el VPR son representativos. EPSS y la presencia en CISA KEV son los publicados por FIRST y CISA el 22 de diciembre de 2026.
 
 ## <img src="docs/assets/icons/image.svg" width="20" height="20" valign="middle"/> Capturas
 
@@ -454,19 +473,22 @@ Los plugins con ID 900000 o superior son inventados para el laboratorio. El rest
 - **Transiciones y carga** con los patrones de Atlas GRC y ai-job-search-es: View Transitions entre vistas, entrada coreografiada (cabecera y como mucho 7 bloques, 45 ms entre ellos), esqueletos solo mientras un scan está en marcha y avisos apilados como Sonner.
 - **Movimiento con los criterios de Emil Kowalski:** curvas `ease-out`, duraciones entre 150 y 320 ms, solo `transform` y `opacity`. Los botones responden al pulsar con escala 0,97, los menús crecen desde su botón, los modales entran desde 0,96 y los avisos salen con un fundido corto. El panel de entrenamiento se desliza con la curva de las hojas de iOS.
 - **Lo frecuente no se anima** (pestañas, filas, navegación); el movimiento queda para lo ocasional.
-- **Con «reducir movimiento»** solo hay fundidos.
+- **Con «reducir movimiento»** solo hay fundidos. También respeta «reducir transparencia» y «aumentar contraste».
+- **Componentes de [Pin UI](https://github.com/shadcn-labs/Pin-UI)** (MIT) adaptados a JavaScript sin dependencias: zona de soltar, buscador, calendario, tareas, pestañas líquidas y cambio de tema.
 - **Accesible:** pestañas con `role="tab"`, barra lateral con nombre al plegarse, foco visible y contrastes AA en las severidades (High pasa a `#c9373d`, 5,1:1 con el blanco).
 
 ## <img src="docs/assets/icons/lock-keyhole.svg" width="20" height="20" valign="middle"/> Privacidad y seguridad
 
 - Content-Security-Policy con `default-src 'none'` y `connect-src 'none'`: la página no puede conectarse a nada.
 - Sin CDN, sin fuentes externas y sin telemetría. El e2e falla si aparece cualquier petición fuera de `file:`.
+- **Todo lo que entra se sanea campo a campo** (lo guardado, las copias y los `.nessus`): tipos, listas cerradas y longitudes; lo desconocido se descarta. Un `.nessus` con DTD o entidades se rechaza.
+- Los CSV neutralizan las celdas que una hoja de cálculo ejecutaría como fórmula.
 - El progreso vive en el `localStorage` de tu navegador. Los informes se generan y se descargan en tu equipo.
 - Nessus DB se cifra con AES-256-GCM y una clave derivada con PBKDF2-SHA-256 (310 000 iteraciones). La prueba comprueba que el archivo no contiene ninguna IP en claro.
 
 ## <img src="docs/assets/icons/flask-conical.svg" width="20" height="20" valign="middle"/> Pruebas
 
-`pruebas/e2e.js` abre el laboratorio en Chromium y hace 194 comprobaciones:
+`pruebas/e2e.js` abre el laboratorio en Chromium y hace 195 comprobaciones:
 
 - completa los 32 ejercicios usando la aplicación, responde un quiz (mal y bien) y ordena la cola de remediación con las flechas;
 - recorre los 6 recorridos guiados de principio a fin con un conductor que pulsa o rellena solo lo que señala cada paso, y abre los 12 capítulos del manual;
@@ -477,13 +499,24 @@ Los plugins con ID 900000 o superior son inventados para el laboratorio. El rest
 - pasa axe-core (WCAG 2.2 AA) 37 veces, también en inglés, en claro y en oscuro;
 - falla si hay errores de consola, peticiones externas o desplazamiento horizontal a 390 px.
 
-`pruebas/idioma.js` (`npm run idioma`) recorre unas 1.400 pantallas en español y en inglés. Falla si con la interfaz en inglés queda un texto en español o con la interfaz en español queda uno en inglés: busca tildes, ¿¡ y palabras frecuentes, y compara los textos que salen idénticos en los dos idiomas. Los idénticos legítimos, que son la parte imitada de Nessus, están en `pruebas/idioma-iguales.json`.
+`pruebas/v27.js` (`npm run v27`) hace otras 220 sobre lo que trae la 2.7.0:
+
+- estado, copias y archivos `.nessus` con código dentro de cada campo: nada se ejecuta;
+- importar, exportar y volver a importar da lo mismo; archivos rotos, cifrados y de más de 8.000 resultados;
+- las fechas de la programación (día 31, 29 de febrero, cambio de hora) y qué pasa si supera la licencia;
+- teclado y foco en filas, pestañas, ventanas, calendario y buscador; deshacer cada borrado;
+- el `.ics` según RFC 5545; los siete acentos en claro y oscuro; cinco anchos de 320 a 1440 px;
+- axe-core (WCAG 2.2 AA) 53 veces.
+
+`pruebas/idioma.js` (`npm run idioma`) recorre unas 1.450 pantallas en español y en inglés. Falla si con la interfaz en inglés queda un texto en español o con la interfaz en español queda uno en inglés: busca tildes, ¿¡ y palabras frecuentes, y compara los textos que salen idénticos en los dos idiomas. Los idénticos legítimos, que son la parte imitada de Nessus, están en `pruebas/idioma-iguales.json`.
 
 ```bash
 cd pruebas
 npm install
 npx playwright install chromium
-npm test          # la prueba completa
+npm test          # el recorrido completo del laboratorio
+npm run v27       # datos hostiles, importación, plan, teclado y móvil
+npm run idioma    # nada sin traducir
 npm run manual    # vuelve a generar e incrustar las imágenes del manual tras cambiar la interfaz
 ```
 
@@ -491,9 +524,10 @@ GitHub Actions ejecuta lo mismo en cada push y en cada PR (`.github/workflows/pr
 
 ## <img src="docs/assets/icons/triangle-alert.svg" width="20" height="20" valign="middle"/> Limitaciones conocidas
 
-- Es una simulación: no escanea redes reales ni descarga plugins. VPR y EPSS son valores fijos.
-- La programación (Schedule) se guarda, pero no lanza scans sola.
-- No importa archivos `.nessus`.
+- Es una simulación: no escanea redes reales ni descarga plugins. VPR es representativo; EPSS y KEV son una foto del 22 de diciembre de 2026 y no se actualizan solos.
+- La programación solo lanza con WhiteFox abierto: una página web no puede despertarse sola.
+- Un `.nessus` muy grande puede no caber en el espacio que da el navegador (unos 5 MB).
+- Probado en Chrome. En Firefox y Safari no se ejecutan las pruebas.
 
 ## <img src="docs/assets/icons/network.svg" width="20" height="20" valign="middle"/> Arquitectura
 
@@ -507,9 +541,10 @@ flowchart LR
   end
   HTML --> NAV((Navegador))
   NAV <--> LS[("localStorage<br/>progreso, perfil y foto")]
-  NAV -->|descargas| OUT["Informes · CSV · .nessus<br/>PNG · copia de seguridad"]
+  NAV -->|descargas| OUT["Informes · CSV · .nessus<br/>PNG · .ics · copia de seguridad"]
+  IN["Tu .nessus o tu copia"] -->|se sanea| NAV
   NAV -. solo si pulsas un enlace .-> EXT["Redes sociales · GitHub"]
-  HTML --> CI["GitHub Actions<br/>e2e.js (Playwright y axe-core)<br/>idioma.js (1.392 pantallas)"]
+  HTML --> CI["GitHub Actions<br/>e2e.js y v27.js (Playwright y axe-core)<br/>idioma.js (1.450 pantallas)"]
   HTML --> GP[GitHub Pages]
 ```
 

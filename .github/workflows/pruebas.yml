@@ -9,9 +9,19 @@ permissions:
   contents: read
 
 jobs:
+  # Cada suite en su máquina: tardan lo que la más lenta, no la suma
   e2e:
-    runs-on: ubuntu-latest
+    # versión fija: ubuntu-latest cambia de sistema sin avisar y Playwright no siempre lo admite el primer día
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { suite: e2e, orden: npm test }
+          - { suite: v27, orden: npm run v27 }
+          - { suite: idioma, orden: npm run idioma }
+    name: ${{ matrix.suite }}
     defaults:
       run:
         working-directory: pruebas
@@ -22,10 +32,9 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
-      - run: npm test
-      - run: npm run idioma
+      - run: ${{ matrix.orden }}
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: capturas
+          name: capturas-${{ matrix.suite }}
           path: pruebas/capturas

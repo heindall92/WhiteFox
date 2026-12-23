@@ -1,5 +1,36 @@
 # Cambios
 
+## 2.7.0 · diciembre de 2026
+
+### Corregido
+
+- **Seguridad: una copia de seguridad manipulada podía ejecutar código** al restaurarla (la frecuencia de la programación se pintaba sin escapar y la copia se aceptaba tal cual). Ahora todo lo que entra, también lo ya guardado en el navegador, se reconstruye campo a campo.
+- **KEV y EPSS no cuadraban con las fuentes.** Contrastados con CISA KEV 2026.12.22 y con FIRST. OpenSSH (179072) figuraba «sin exploit» cuando hay pruebas de concepto públicas; los textos del laboratorio hablan ahora de «sin explotación conocida». Redis sin contraseña ya no lleva EPSS, porque no tiene CVE. El detalle muestra la fecha de alta en KEV y la de consulta.
+- Los borrados eran definitivos. Mover a la papelera, vaciarla, y borrar reglas, políticas o ejecuciones se puede **deshacer** durante 10 segundos; vaciar la papelera pide además confirmación.
+- **Teclado:** las filas no se podían abrir sin ratón, el foco se perdía cada vez que la pantalla se repintaba y se escapaba por detrás de las ventanas.
+- En inglés y en español, la pestaña Historial quedaba cortada a 1440 px. El panel de Entrenamiento tapaba la barra superior en pantallas anchas.
+- La hoja «Más» del móvil no tenía la animación ni el asa que estaban escritas: dos saltos de línea literales anulaban ese CSS.
+- El tema guardado se aplica antes de pintar: se acabó el parpadeo.
+- La zona horaria del editor era fija (Europe/Madrid); ahora es la tuya.
+- Una celda de CSV que empieza por `=`, `+`, `-` o `@` ya no se abre como fórmula.
+
+### Nuevo
+
+- **Importar `.nessus`** (v2, hasta 40 MB) y el `.db` cifrado de WhiteFox, con zona de soltar y vista previa. Usa los datos del archivo: VPR, EPSS, KEV, CVE, salidas y credenciales. Es de solo lectura y no cuenta para la licencia ni para los ejercicios.
+- **La programación lanza de verdad** mientras la aplicación está abierta, y al abrirla recupera la última ejecución perdida. El editor enseña las tres próximas.
+- **Mi plan:** calendario con ejercicios, tareas, escaneos programados y reglas que caducan; reparto automático por días y exportación `.ics`.
+- **Buscador** (Ctrl K o ⌘ K) de escaneos, equipos, hallazgos, ejercicios, manual, glosario y ajustes. Solo enseña lo que tú ya has escaneado.
+- **Avisos:** escaneos terminados, programados que salen o fallan, reglas que caducan e insignias.
+- **Restaurar una copia** enseña antes qué cambia, y se puede deshacer.
+- **Siete colores de acento**, con contraste AA en claro y en oscuro.
+- **Móvil:** tablas como tarjetas, selector de orden, acciones secundarias en «⋯» y botones de 44 px.
+- Respeta «reducir transparencia» y «aumentar contraste».
+- El `.nessus` exportado incluye sinopsis, descripción, solución, vectores, EPSS, KEV, fechas y referencias.
+
+### Pruebas
+
+- `pruebas/v27.js`, con 220 comprobaciones. La CI corre las tres suites en paralelo y fija Ubuntu 24.04.
+
 ## 2.6.2 · noviembre de 2026
 
 - Primera visita en orden: en la portada se abre primero «Antes de empezar: ¿quién eres?» y, al guardar los datos o pulsar «Ahora no» (o cerrar la ventana), se abre la bienvenida. Antes la bienvenida no salía sola después de los datos. Solo ocurre la primera vez: al recargar no se repite ninguna de las dos.

@@ -45,7 +45,7 @@ const CAPS = [
   const page = await ctx.newPage();
   page.on('pageerror', e => { console.error('Error en la página:', e.message); process.exitCode = 1; });
   await page.goto('file://' + HTML);
-  await page.waitForSelector('main');
+  await page.waitForSelector('.modal.ob-modal'); // la primera visita pide el perfil: si no se espera, su ventana sale después y tapa la imagen
   // Laboratorio con datos: descubrimiento y un scan con credenciales de los hosts vivos
   await page.evaluate(() => {
     UI.obFirst = false; closeModal(); localStorage.clear(); S = fresh(); S.profile = { name: 'Laura Gómez Ruiz', user: 'laura', email: '', role: 'Analista de riesgos', asked: 1 }; seed(); S.speed = 10; S.events.welcome = Date.now(); coachHidden = true; save();
@@ -61,7 +61,7 @@ const CAPS = [
   await enc.setContent('<canvas id="c"></canvas>');
   const result = {};
   for (const [k, c] of CAPS.entries()) {
-    await page.evaluate(() => { closeModal(); UI.menu = null; UI.filters = []; UI.filterOpen = false; });
+    await page.evaluate(() => { closeModal(); S.notif = []; renderTop(); UI.menu = null; UI.filters = []; UI.filterOpen = false; });
     await page.evaluate(c.setup);
     await page.waitForTimeout(1100);
     if (c.after) { await page.evaluate(c.after); await page.waitForTimeout(250); }
