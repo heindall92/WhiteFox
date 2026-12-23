@@ -27,6 +27,35 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
+### Pin UI (componentes adaptados)
+
+- https://github.com/shadcn-labs/Pin-UI, © Rachit Thakur. Su README declara los componentes bajo licencia MIT; no incluyen el nombre, el logotipo ni el material de demostración, que aquí no se usan.
+- Zona de soltar (Dynamic Drop Zone), buscador (Search Card), calendario (Calendar Card), tareas (Task Card), pestañas (Liquid Tabs) y cambio de tema (Theme Switch), reescritos en JavaScript y CSS sin dependencias dentro de `index.html`. Cada bloque lleva la indicación «Adapted from Pin UI (MIT)».
+
+```
+MIT License
+
+Copyright (c) Rachit Thakur
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 ## Solo para las pruebas (no van dentro de la aplicación)
 
 Se instalan con `npm install` en `pruebas/` y no se copian en el repositorio.
