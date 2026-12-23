@@ -10,7 +10,7 @@
 
 <p align="center">
   <img alt="Licencia: todos los derechos reservados" src="https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-1A4F8A?style=flat"/>
-  <img alt="Versión 2.7.0" src="https://img.shields.io/badge/versi%C3%B3n-2.7.0-4A97E8?style=flat"/>
+  <img alt="Versión 2.7.1" src="https://img.shields.io/badge/versi%C3%B3n-2.7.1-4A97E8?style=flat"/>
   <img alt="Idiomas ES y EN" src="https://img.shields.io/badge/idiomas-ES%20%C2%B7%20EN-7C4DFF?style=flat"/>
   <img alt="32 ejercicios" src="https://img.shields.io/badge/ejercicios-32-7C4DFF?style=flat"/>
   <img alt="Manual de 12 capítulos" src="https://img.shields.io/badge/manual-12%20cap%C3%ADtulos-4A97E8?style=flat"/>
@@ -80,7 +80,7 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
     </tr>
     <tr>
       <td valign="top"><code>├─ ◈ pruebas:</code><br><br>
-        <img alt="E2E" src="https://img.shields.io/badge/comprobaciones-415-2E8B57?style=for-the-badge"/>
+        <img alt="E2E" src="https://img.shields.io/badge/comprobaciones-428-2E8B57?style=for-the-badge"/>
         <img alt="axe" src="https://img.shields.io/badge/axe-0%20infracciones-2E8B57?style=for-the-badge"/><br>
         <sub><code>los 32 ejercicios, los 6 recorridos y los 12 capítulos usando la app · red y consola vigiladas · claro y oscuro, 1440 y 390 px</code></sub>
       </td>
@@ -94,7 +94,7 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
   </tbody>
   <tfoot>
     <tr>
-      <td colspan="2"><code>version: 2.7.0&nbsp;&nbsp;·&nbsp;&nbsp;licencia simulada: Essentials Plus (20 IPs) o Essentials (5 IPs)&nbsp;&nbsp;·&nbsp;&nbsp;red: 192.168.56.0/24 (ficticia)</code></td>
+      <td colspan="2"><code>version: 2.7.1&nbsp;&nbsp;·&nbsp;&nbsp;licencia simulada: Essentials Plus (20 IPs) o Essentials (5 IPs)&nbsp;&nbsp;·&nbsp;&nbsp;red: 192.168.56.0/24 (ficticia)</code></td>
     </tr>
   </tfoot>
 </table>
@@ -104,6 +104,10 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
 ---
 
 ## <img src="docs/assets/icons/sparkles.svg" width="20" height="20" valign="middle"/> Novedades
+
+### 2.7.1 · diciembre de 2026 · Se ve bien con cualquier letra del sistema
+
+Pestañas, botones y barra del móvil ya no se cortan con letras más anchas, y «Siguiente paso» no queda bajo la barra inferior.
 
 ### 2.7.0 · diciembre de 2026 · Tus resultados, tu plan y datos que cuadran
 
@@ -499,7 +503,7 @@ Los plugins con ID 900000 o superior son inventados para el laboratorio. El rest
 - pasa axe-core (WCAG 2.2 AA) 37 veces, también en inglés, en claro y en oscuro;
 - falla si hay errores de consola, peticiones externas o desplazamiento horizontal a 390 px.
 
-`pruebas/v27.js` (`npm run v27`) hace otras 220 sobre lo que trae la 2.7.0:
+`pruebas/v27.js` (`npm run v27`) hace otras 233 sobre lo que trae la 2.7.0:
 
 - estado, copias y archivos `.nessus` con código dentro de cada campo: nada se ejecuta;
 - importar, exportar y volver a importar da lo mismo; archivos rotos, cifrados y de más de 8.000 resultados;

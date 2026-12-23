@@ -1,5 +1,13 @@
 # Cambios
 
+## 2.7.1 · diciembre de 2026
+
+- Con una letra del sistema más ancha que la habitual (DejaVu en muchos Linux, Verdana) se cortaban las pestañas de resultados y algún botón, y «Más» se salía de la barra del móvil. Ahora las pestañas se aprietan antes de cortarse, los botones parten línea y la barra reparte el ancho según cada etiqueta.
+- En el móvil, «Siguiente paso» quedaba medio tapado por la barra inferior.
+- Al cambiar de pantalla, el contenido se pintaba un instante encima de la barra inferior.
+- Cinco reglas de letra no eran CSS válido y el navegador las ignoraba: las etiquetas de la barra del móvil salían más grandes de lo previsto.
+- `pruebas/v27.js` pasa de 220 a 233 comprobaciones: repite los anchos extremos con una letra ancha.
+
 ## 2.7.0 · diciembre de 2026
 
 ### Corregido
