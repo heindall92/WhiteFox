@@ -10,6 +10,8 @@
 - **Teclado:** las filas no se podían abrir sin ratón, el foco se perdía cada vez que la pantalla se repintaba y se escapaba por detrás de las ventanas.
 - En inglés y en español, la pestaña Historial quedaba cortada a 1440 px. El panel de Entrenamiento tapaba la barra superior en pantallas anchas.
 - La hoja «Más» del móvil no tenía la animación ni el asa que estaban escritas: dos saltos de línea literales anulaban ese CSS.
+- Con una letra del sistema más ancha (DejaVu, Verdana) se cortaban pestañas y botones, y «Más» se salía de la barra del móvil. Cinco reglas de letra no eran CSS válido y el navegador las ignoraba.
+- En el móvil, «Siguiente paso» quedaba medio tapado por la barra inferior, y el contenido se pintaba encima de la barra al cambiar de pantalla.
 - El tema guardado se aplica antes de pintar: se acabó el parpadeo.
 - La zona horaria del editor era fija (Europe/Madrid); ahora es la tuya.
 - Una celda de CSV que empieza por `=`, `+`, `-` o `@` ya no se abre como fórmula.
@@ -29,7 +31,7 @@
 
 ### Pruebas
 
-- `pruebas/v27.js`, con 220 comprobaciones. La CI corre las tres suites en paralelo y fija Ubuntu 24.04.
+- `pruebas/v27.js`, con 233 comprobaciones, que repiten los anchos extremos con una letra ancha. La CI corre las tres suites en paralelo y fija Ubuntu 24.04.
 
 ## 2.6.2 · noviembre de 2026
 

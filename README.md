@@ -80,7 +80,7 @@ En una entrevista para gestión de riesgos te preguntarán por Nessus, por CVSS 
     </tr>
     <tr>
       <td valign="top"><code>├─ ◈ pruebas:</code><br><br>
-        <img alt="E2E" src="https://img.shields.io/badge/comprobaciones-415-2E8B57?style=for-the-badge"/>
+        <img alt="E2E" src="https://img.shields.io/badge/comprobaciones-428-2E8B57?style=for-the-badge"/>
         <img alt="axe" src="https://img.shields.io/badge/axe-0%20infracciones-2E8B57?style=for-the-badge"/><br>
         <sub><code>los 32 ejercicios, los 6 recorridos y los 12 capítulos usando la app · red y consola vigiladas · claro y oscuro, 1440 y 390 px</code></sub>
       </td>
@@ -499,7 +499,7 @@ Los plugins con ID 900000 o superior son inventados para el laboratorio. El rest
 - pasa axe-core (WCAG 2.2 AA) 37 veces, también en inglés, en claro y en oscuro;
 - falla si hay errores de consola, peticiones externas o desplazamiento horizontal a 390 px.
 
-`pruebas/v27.js` (`npm run v27`) hace otras 220 sobre lo que trae la 2.7.0:
+`pruebas/v27.js` (`npm run v27`) hace otras 233 sobre lo que trae la 2.7.0:
 
 - estado, copias y archivos `.nessus` con código dentro de cada campo: nada se ejecuta;
 - importar, exportar y volver a importar da lo mismo; archivos rotos, cifrados y de más de 8.000 resultados;
